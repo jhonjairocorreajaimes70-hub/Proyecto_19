@@ -1,0 +1,138 @@
+{
+  "javascript": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Diferencia entre let y const",
+            "author": "usuario_demo_1",
+            "score": 431,
+            "permalink": "/r/javascript/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Cómo funciona async/await",
+            "author": "usuario_demo_2",
+            "score": 312,
+            "permalink": "/r/javascript/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Mi primer proyecto sin frameworks",
+            "author": "usuario_demo_3",
+            "score": 31,
+            "permalink": "/r/javascript/"
+          }
+        }
+      ]
+    }
+  },
+  "learnprogramming": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Consejos para depurar código",
+            "author": "usuario_demo_1",
+            "score": 431,
+            "permalink": "/r/learnprogramming/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Por dónde empezar con Git",
+            "author": "usuario_demo_2",
+            "score": 312,
+            "permalink": "/r/learnprogramming/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Cómo practicar lógica",
+            "author": "usuario_demo_3",
+            "score": 31,
+            "permalink": "/r/learnprogramming/"
+          }
+        }
+      ]
+    }
+  },
+  "webdev": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Flexbox o Grid",
+            "author": "usuario_demo_1",
+            "score": 431,
+            "permalink": "/r/webdev/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Accesibilidad en formularios",
+            "author": "usuario_demo_2",
+            "score": 312,
+            "permalink": "/r/webdev/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Qué es una API REST",
+            "author": "usuario_demo_3",
+            "score": 31,
+            "permalink": "/r/webdev/"
+          }
+        }
+      ]
+    }
+  },
+  "colombia": {
+    "kind": "Listing",
+    "data": {
+      "children": [
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Recomendaciones para visitar Boyacá",
+            "author": "usuario_demo_1",
+            "score": 431,
+            "permalink": "/r/colombia/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Eventos de tecnología",
+            "author": "usuario_demo_2",
+            "score": 312,
+            "permalink": "/r/colombia/"
+          }
+        },
+        {
+          "kind": "t3",
+          "data": {
+            "title": "Estudiar programación",
+            "author": "usuario_demo_3",
+            "score": 31,
+            "permalink": "/r/colombia/"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica de metadatos y caracteres -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cliente de Reddit por Carriles</title>
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Encabezado principal de la aplicación -->
+  <header class="app-header">
+    <h1>Reddit Client</h1>
+    <small>Datos simulados: no provienen de Reddit.</small>
+    <!-- Botón para abrir el modal de agregar carril -->
+    <button id="open-modal-btn" class="btn btn-primary">+ Agregar Subreddit</button>
+  </header>
+
+  <!-- Contenedor principal donde se renderizan los carriles en columnas -->
+  <main id="lanes-container" class="lanes-container"></main>
+
+  <!-- Ventana emergente (modal) para ingresar un nuevo subreddit -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <!-- Botón de cierre de la ventana modal -->
+      <button type="button" id="close-modal-btn" class="close-btn" aria-label="Cerrar">&times;</button>
+      <h2>Agregar Subreddit</h2>
+      
+      <!-- Formulario de entrada -->
+      <form id="add-subreddit-form">
+        <label for="subreddit-input">Nombre del Subreddit:</label>
+        <input type="text" id="subreddit-input" placeholder="ej. javascript, learnprogramming" required>
+        <!-- Mensaje para indicar errores de validación -->
+        <p id="error-message" class="error-message hidden"></p>
+        <button type="submit" class="btn btn-primary">Buscar y Agregar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Script principal con la lógica de la aplicación -->
+  <script src="redditService.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
